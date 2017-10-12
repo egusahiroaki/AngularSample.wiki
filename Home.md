@@ -6,3 +6,8 @@
 - constructor should not contain complex logic, especially a constructor that calls a server, such as a data access method.
 - [ケバブケース（kebab-case）について調べた
 ](https://qiita.com/ybiquitous/items/75288bacb596a82a2805)
+
+
+TypeScriptについて  
+
+- http://www.fumiononaka.com/Business/html5/FN1609003.html
