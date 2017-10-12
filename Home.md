@@ -11,3 +11,9 @@
 TypeScriptについて  
 
 - http://www.fumiononaka.com/Business/html5/FN1609003.html
+
+- TypeScript
+- テストコード
+- ルーティング
+- 状態管理
+- コンポーネント間のデータ送受
