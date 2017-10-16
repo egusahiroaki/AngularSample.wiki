@@ -18,5 +18,7 @@ $ tsc index.ts && node index.ts
 ```
 
 
+# 参考
 
-[参考](https://qiita.com/ochiochi/items/efdaa0ae7d8c972c8103)
+[TypeScriptチュートリアル① -環境構築編-](https://qiita.com/ochiochi/items/efdaa0ae7d8c972c8103)
+[TypeScript超入門(2)：構文を理解する](https://qiita.com/ringtail003/items/7ccf992f18b768e0e633)
