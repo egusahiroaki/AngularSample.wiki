@@ -46,6 +46,7 @@ var str2 = 'string2'; // 初期化子の型から型推論されstring型を指�
 [TypeScriptチュートリアル① -環境構築編-](https://qiita.com/ochiochi/items/efdaa0ae7d8c972c8103)
 [TypeScript超入門(2)：構文を理解する](https://qiita.com/ringtail003/items/7ccf992f18b768e0e633)
 [TypeScript早わかりチートシート【1.5.3対応】](http://www.buildinsider.net/language/quicktypescript/01#type-inference)
+[TypeScriptでクラスを扱った後、さらにコードを短くしてみる。](https://qiita.com/ryo-ma/items/44c2dd522c98f4ae7ba8)
 
 # 今更ESシリーズについて
 
