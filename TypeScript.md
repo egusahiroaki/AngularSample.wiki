@@ -2,6 +2,8 @@
 
 TypeScript -> JavaScriptにコンパイルして利用。
 
+詳しい情報は[こちら](http://anton0825.hatenablog.com/entry/2015/07/06/000000)
+
 ## TypeScript コンパイラのinstall
 
 ```
