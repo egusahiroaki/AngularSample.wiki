@@ -1,2 +1,10 @@
-AOTについて  
-https://qiita.com/Quramy/items/a603ddb47d6e4b3497e1
+AoT Compileは Ahead of Time Compileのことで、事前にコンパイルすること。（なんの事前かを調べる）  
+アプリをビルドする際に、templateのhtmlも一緒にコンパイルすること。  
+
+開発時はAoT, 本番時はAoTを利用するみたいなユースケース（?）
+
+
+
+# 参考
+[AOTについて](https://qiita.com/Quramy/items/a603ddb47d6e4b3497e1)
+[Angular2でAoT Compile試してみた](https://qiita.com/sisisin/items/3205ac6f0cd746e374e4#_reference-b15be319aa2f694d00ca)
