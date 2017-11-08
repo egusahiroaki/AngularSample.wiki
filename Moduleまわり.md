@@ -1,0 +1,3 @@
+- [公式サイト](https://angular.io/guide/ngmodule)
+- [公式サイトのサンプル](https://embed.plnkr.co/?show=preview)
+- [利用例](https://github.com/Yamamoto0525/NgChat/blob/4e1783fa686497bf6f14ec59678c150a97bfde46/src/app/app.module.ts)
